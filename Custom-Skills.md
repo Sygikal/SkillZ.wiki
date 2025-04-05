@@ -40,4 +40,7 @@
 - 'key' is what is used to translate the skills
 - `attributes` is an array of attributes to award the player
    - `id` is the position of the attribute on the attribute list in the skills menu (optional)
-   -
+   - `type` is the attribute id
+   - `base` is the base value of the attribute (what it will start out as when you have no points)
+   - `operation` how the attribute is calculated per level (ADDITION: add constant per level, MULTIPLY_BASE: adds a multiplicative of the base value, MULTIPLY_TOTAL: adds a multiplicative of whatever the current value is (you should probably never use this))
+   - `value` the value to add or multiply by
