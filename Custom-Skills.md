@@ -1,6 +1,7 @@
 - Create a datapack with your own namespace and add a `skills` & `restrictions` directory.
 - In the `skills` directory add a json file with your skill.
- ```"constitution": {
+ ```
+"constitution": {
     "replace": false,
     "id": 0,
     "key": "constitution",
@@ -20,4 +21,5 @@
         "key": "healthRegen"
       }
     ]
-  }```
+  }
+```
