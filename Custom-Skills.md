@@ -1,10 +1,11 @@
 - Create a datapack with your own namespace and add a `skills` & `restrictions` directory.
-- In the `skills` directory add a json file with your skill.
+- In the `skills` directory add a json file and add your skills (eg `customskills.json`).
  ```
-"constitution": {
+{
+"customskill1": {
     "replace": false,
-    "id": 0,
-    "key": "constitution",
+    "id": 12,
+    "key": "customskill1",
     "level": 20,
     "attributes": [
       {
@@ -21,5 +22,22 @@
         "key": "healthRegen"
       }
     ]
+  },
+"customskill2": {
+    "replace": false,
+    "id": 13,
+    "key": "customskill2",
+    "level": 20,
+    "attributes": [
+    ],
+    "bonus": [
+    ]
   }
+}
 ```
+- The `id` is not too important unless you have the `replace` field set to true, in which case it will replace another skills with that same id
+- `level` is the skills max level
+- 'key' is what is used to translate the skills
+- `attributes` is an array of attributes to award the player
+   - `id` is the position of the attribute on the attribute list in the skills menu (optional)
+   -
