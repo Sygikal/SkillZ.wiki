@@ -1,4 +1,4 @@
-- Create a datapack with your own namespace and add a `skills` & `restrictions` directory.
+- In a datapack with your own namespace and add the `skills` directory.
 - In the `skills` directory add a json file and add your skills (eg `customskills.json`).
  ```
 {
@@ -47,3 +47,4 @@
      - `MULTIPLY_BASE`: adds a multiplicative of the base value
      - `MULTIPLY_TOTAL`: adds a multiplicative of whatever the current value is (you should probably never use this)
    - `value` the value to add or multiply by
+- `bonus` bonus id that should be unlocked at a certain level
