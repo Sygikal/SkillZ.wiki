@@ -14,6 +14,19 @@
       "minecraft:brush"
     ],
     "mining": []
+  },
+  {
+    "replace": false,
+    "skills": {
+      "foraging": 1
+    },
+    "blocks": [
+       "minecraft:sweet_berry_bush"
+    ],
+    "crafting": [],
+    "entities": [],
+    "items": [],
+    "mining": []
   }
 ]
 ```
