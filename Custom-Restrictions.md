@@ -1,8 +1,8 @@
 - In a datapack with your own namespace and add the `restriction` directory.
-- In the `restriction` directory add a json file and add your restrictions (eg `customrestrictions.json`).
+- In the `restriction` directory add a json array file and add your restrictions (eg `customrestrictions.json`).
  ```
-{
-"customskill1_8": {
+[
+  {
     "replace": false,
     "skills": {
       "customskill1": 8
@@ -15,10 +15,9 @@
     ],
     "mining": []
   }
-}
+]
 ```
-- name of the object is not to important, but it should help you identify it
-- `replace` is whether or not this restriction should replace another of the same name
+- `replace` is whether or not this restriction should replace another that has the same restrictables (item,block,enchantment,etc)
 - `skills` is the skills you want this restriction to become available at (there can be multiple)
 - `blocks` restricts block placing & interacting
 - `crafting` restricts item & block crafting
