@@ -1,5 +1,6 @@
 - In a datapack with your own namespace and add the `skill` directory.
-- In the `skill` directory add a json file and named after the skill you want (eg foraging.json)
+- In the `skill` directory add a json file and named after the skill you want (eg `foraging.json`)
+(Whatever you name the file will be the id of the skill)
  ```
   {
     "maxlevel": 20,
