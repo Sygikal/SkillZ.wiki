@@ -4,11 +4,13 @@
  ```
   {
     "maxlevel": 20,
+    "index": 0,
     "attributes": [
       {
         "id": 0,
         "type": "generic.max_health",
         "base": 8,
+        "set_base_value": true,
         "operation": "ADDITION",
         "value": 1
       }
@@ -22,10 +24,12 @@
   }
 ```
 - `maxlevel` is the skills max level
+- `index` (optional) custom order in the Skill Screen, by default all skills are index 999
 - `attributes` is an array of attributes to award the player
    - `id` is the position of the attribute on the attribute list in the skills menu (optional)
    - `type` is the attribute id
    - `base` is the base value of the attribute (what it will start out as when you have no points)
+   - `set_base_value` whether or not the base value will be used
    - `operation` how the attribute is calculated per level
      - `ADDITION`: add constant per level
      - `MULTIPLY_BASE`: adds a multiplicative of the base value
