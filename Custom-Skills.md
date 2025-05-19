@@ -1,3 +1,4 @@
+# Defining the Skill
 - In a datapack with your own namespace and add the `skill` directory.
 - In the `skill` directory add a json file and named after the skill you want (eg `foraging.json`)
 (Whatever you name the file will be the id of the skill)
@@ -36,3 +37,9 @@
      - `MULTIPLY_TOTAL`: adds a multiplicative of whatever the current value is (you should probably never use this)
    - `value` the value to add or multiply by
 - `bonus` bonus id that should be unlocked at a certain level
+
+
+# Setting an Icon
+- Icons must be 16x16 pixels
+- Must have the same file name as their id
+- Placed at `skillz/textures/gui/sprites/[ID].png`
