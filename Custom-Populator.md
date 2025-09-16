@@ -41,12 +41,12 @@ Generate restriction for armor material, calculated as (`total_armor` + `total_p
 ID: `skillz:tool_material`
 
 Args:
-- `algorithm` (String Array): Algorithm to get value from
+- `algorithm` (String): Algorithm to get value from
      - `MINING_LEVEL`: Materials mining level
      - `ATTACK_DAMAGE`: Materials attack damage
      - `ENCHANTABILITY`: Materials enchantability divided by 2
      - `MINING_SPEED`: Materials mining speed
-- `tool_type` (String Array): Which tool type should be calculated
+- `tool_type` (String): Which tool type should be calculated
      - `ALL`, `PICKAXE`, `AXE`, `SWORD`, `SHOVEL`, `HOE`
 - `item_blacklist` (Optional) (Identifier Array): IDs of items to skip 
 
@@ -56,7 +56,7 @@ Generate restriction for tool material
 ID: `skillz:enchantment_populator`
 
 Args:
-- `algorithm` (String Array): Algorithm to get value from
+- `algorithm` (String): Algorithm to get value from
      - `MIN_POWER`: Enchantment min power based on level
      - `MAX_POWER`: Enchantment max power based on level (which is just `MIN_POWER + 5)
      - `WEIGHT`: Its enchantment weight
@@ -70,7 +70,7 @@ Generate restriction for enchantments
 ID: `skillz:mining_populator`
 
 Args:
-- `algorithm` (String Array): Algorithm to get value from
+- `algorithm` (String): Algorithm to get value from
      - `RESISTANCE`: Blocks resistance (Same as hardness most of the time)
      - `HARDNESS`: Blocks hardness
 - `tags` (Tag Array (No #)): Tags of blocks to be calculated
