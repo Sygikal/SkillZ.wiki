@@ -4,9 +4,12 @@
 [
   {
     "replace": false,
-    "skills": {
-      "customskill1": 8
-    },
+    "skills": [
+       {
+          "skill": "customskills:archeology",
+          "level": 5
+       }
+    ],
     "blocks": [],
     "crafting": [],
     "entities": [],
@@ -17,9 +20,12 @@
   },
   {
     "replace": false,
-    "skills": {
-      "foraging": 1
-    },
+    "skills": [
+       {
+          "skill": "customskills:foraging",
+          "level": 1
+       }
+    ],
     "blocks": [
        "minecraft:sweet_berry_bush"
     ],
@@ -30,10 +36,16 @@
   }
 ]
 ```
-- `replace` is whether or not this restriction should replace another that has the same restrictables (item,block,enchantment,etc)
-- `skills` is the skills you want this restriction to become available at (there can be multiple)
-- `blocks` restricts block placing & interacting
-- `crafting` restricts item & block crafting
-- `entities` restricts spawning & usage
-- `items` restricted item usage
-- `mining` restricts block mining
+- `replace` (Optional) (Boolean, default `false`): is whether or not this restriction should override others with the same entries 
+     - (eg. If there are two restrictions for `minecraft:brush`, the one that has `"replace": true` will be the one that is used)
+- `skills` (Object Array): Array of skills you want this restriction to become available at (there can be multiple):
+     - `skill` (String): Id of skill
+     - `level` (Integer): Level to restrict to
+- `blocks` (Optional) (String Array): List of blocks to restrict placing & interacting
+- `crafting` (Optional) (String Array): List of items or blocks to restrict crafting
+- `entities` (Optional) (String Array): List of entities to restrict interaction (or spawn egg usage)
+- `items` (Optional) (String Array): List of items to restrict usage
+- `mining` (Optional) (String Array): List of blocks to restrict mining
+- `enchantments` (Optional) (Object Array): Array of enchantments to restrict usage for <br>
+     - `name` (String): Name of enchantment
+     - `level` (Integer): Level of enchantment to restrict
