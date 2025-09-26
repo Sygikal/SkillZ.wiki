@@ -1,40 +1,42 @@
 - In a datapack with your own namespace and add the `restriction` directory.
 - In the `restriction` directory add a json array file and add your restrictions (eg `customrestrictions.json`).
  ```
-[
-  {
-    "replace": false,
-    "skills": [
-       {
-          "skill": "customskills:archeology",
-          "level": 5
-       }
-    ],
-    "blocks": [],
-    "crafting": [],
-    "entities": [],
-    "items": [
-      "minecraft:brush"
-    ],
-    "mining": []
-  },
-  {
-    "replace": false,
-    "skills": [
-       {
-          "skill": "customskills:foraging",
-          "level": 1
-       }
-    ],
-    "blocks": [
-       "minecraft:sweet_berry_bush"
-    ],
-    "crafting": [],
-    "entities": [],
-    "items": [],
-    "mining": []
-  }
-]
+{
+    "restrictions": [
+      {
+        "replace": false,
+        "skills": [
+           {
+              "skill": "customskills:archeology",
+              "level": 5
+           }
+        ],
+        "blocks": [],
+        "crafting": [],
+        "entities": [],
+        "items": [
+          "minecraft:brush"
+        ],
+        "mining": []
+      },
+      {
+        "replace": false,
+        "skills": [
+           {
+              "skill": "customskills:foraging",
+              "level": 1
+           }
+        ],
+        "blocks": [
+           "minecraft:sweet_berry_bush"
+        ],
+        "crafting": [],
+        "entities": [],
+        "items": [],
+        "mining": []
+      }
+    ]
+}
 ```
 - `replace` (Optional) (Boolean, default `false`): is whether or not this restriction should override others with the same entries 
      - (eg. If there are two restrictions for `minecraft:brush`, the one that has `"replace": true` will be the one that is used)
