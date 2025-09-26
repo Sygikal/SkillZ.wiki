@@ -1,0 +1,31 @@
+Until I move the bonus system to its own mod, here is a list of the current ones and what they do:
+
+- `bonusapi:health_absorption` Grants absorption when regenerating with full saturation
+- `bonusapi:health_regen` Grants `level * config` extra healing when healing from hunger
+- `bonusapi:merchant_immunity` Grants immunity to reputation decrease and attack call on damaging merchant
+- `bonusapi:anvil_xp_cap` Caps Anvil XP Cost to `config`
+- `bonusapi:anvil_xp_discount` Grants inverse `level * config` discount on anvil xp cost
+- `bonusapi:anvil_xp_recovery` `config` chance to not use XP in anvil
+- `bonusapi:double_ore_drop` Grants `level * config` chance to drop double ore
+- `bonusapi:attack_knockback` Grants `level * config` chance to deal knockback
+- `bonusapi:critical_attack` Each level grants `level * config` chance to critical hit
+- `bonusapi:double_attack`_damage Grants `level * config` chance to double melee damage
+- `bonusapi:death_grace` Grants `config` chance to grace death after critical damage
+- `bonusapi:evade_damage` `config` chance to evade damage
+- `bonusapi:trade_price_discount` Grants inverse `level * config` discount on  trading
+- `bonusapi:tnt_strength` Grants `+config` tnt strength
+- `bonusapi:fall_damage_reduction` Grants `+level * config` fall damage reduction
+- `bonusapi:critical_attack_damage` Grants `+level * config` damage on critical hit
+- `bonusapi:breed_twin` Grants `config` chance to breed twins
+- `bonusapi:increased_nutrition` Grants `level * config` more % nutrition when eating food
+- `bonusapi:exhaustion_reduction` Grants inverse `level * config` % exhaustion reduction
+- `bonusapi:bow_double_damage` Grants `config` chance for double bow damage
+- `bonusapi:bow_damage` Grants `+level * config` to arrow damage
+- `bonusapi:crossbow_damage` Grants `+level * config` on damage from crossbow
+- `bonusapi:double_crossbow_damage` Grants `config` chance for double damage with crossbow
+- `bonusapi:keep_durability` Grants `level * config` chance to skip durability loss
+- `bonusapi:extra_potion_effect` Grants `config` chance to increase effect amplifier by one
+- `bonusapi:trade_xp` Grants `level * config` more Level xp from trading
+- `bonusapi:tnt_strength` Grants `+config` tnt strength
+- `bonusapi:double_crop_drop` Grants `level * config` chance to double plant drop
+- `bonusapi:damage_reflection` Grants `level * config` chance to reflect incoming damage
