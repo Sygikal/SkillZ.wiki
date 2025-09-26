@@ -6,7 +6,7 @@
 - `id` -> `index`
 
 # Bonus
-- `key` is now the identifier of the bonus you can find a list here
+- `key` is now the identifier of the bonus you can find a list [here](https://github.com/Sygikal/SkillZ/wiki/Bonus-List)
 
 # Restriction
 - The file has to be wrapped in `{}` as it is now an object and the original array of restrictions should be included in `restrictions: []`
