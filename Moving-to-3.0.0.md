@@ -12,4 +12,4 @@
 - The file has to be wrapped in `{}` as it is now an object and the original array of restrictions should be included in `restrictions: []`
 
 # Translations
-- Basically all translations have changed sooo you can look at the file here to see what happened, main thing is that skills and bonuses are referenced by their id.
+- Basically all translations have changed sooo you can look at the file [here](https://github.com/Sygikal/SkillZ/blob/master/src/main/resources/assets/skillz/lang/en_us.json) to see what happened, main thing is that skills and bonuses are referenced by their id.
