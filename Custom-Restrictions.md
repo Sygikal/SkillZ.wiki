@@ -51,3 +51,12 @@
 - `enchantments` (Optional) (Object Array): Array of enchantments to restrict usage for <br>
      - `name` (String): Name of enchantment
      - `level` (Integer): Level of enchantment to restrict
+- `nbt` (Optional) (Object Array): Array of NBT to restrict an item based on
+     - `type` (String): Type of nbt restriction. Must use key in this field and add it as another key. Supported types are:
+          - `item` (Identifier): Id of the item to read NBT from
+     - `key (String): The key of the nbt to read. Can be split by using `\"` for depth.
+     - `value` (String): Value the key should match, currently only supports strings.
+     - `condition` (String): Condition for nbt matching:
+          - `STRING_EQUALS`
+          - `STRING_CONTAINS`
+          - `STRING_ENDS_WITH`
